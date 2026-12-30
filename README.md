@@ -36,10 +36,10 @@ Built in Cisco Packet Tracer.
 - ICMP inspection
 
 ## Network Topology
-![Network topology](Topology.png)
+![Network topology](topology.png)
 
 ## Project Files
-- [ASA Firewall VPN Project - Packet Tracer File](Asa-vpn-lab.pkt)
+- [ASA Firewall VPN Project - Packet Tracer File](Aca-vpn-lab.pkt)
 - [ASA Firewall VPN Project - Documentation](Documentation.pdf)
 
 ## How to Test
