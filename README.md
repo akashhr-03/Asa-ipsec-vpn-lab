@@ -39,8 +39,8 @@ Built in Cisco Packet Tracer.
 ![Network topology](topology.png)
 
 ## Project Files
-- [ASA Firewall VPN Project - Packet Tracer File](Aca-vpn-lab.pkt)
-- [ASA Firewall VPN Project - Documentation](Documentation.pdf)
+- [ASA Firewall VPN Project - Packet Tracer File](Asa-vpn-lab.pkt)
+- [ASA Firewall VPN Project - Documentation](Documentation.docx)
 
 ## How to Test
 
@@ -73,4 +73,4 @@ Note: the first ping may time out, so just run it again
 The pre-shared key used here is for lab practice only.
 
 ## Author
-Billa Laxminarasimha – [www.linkedin.com/in/akash-hr-643491456]
+Akash H R – [www.linkedin.com/in/akash-hr-643491456]
